@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/SherClockHolmes/webpush-go v1.4.0
-	github.com/nicholas-fedor/shoutrrr v0.21.2
+	github.com/nicholas-fedor/shoutrrr v0.28.0
 	github.com/pelletier/go-toml/v2 v2.4.3
 	modernc.org/sqlite v1.60.1
 )
